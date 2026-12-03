@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twin Cities Animal Rescue | Contact and Get Involved</title>
+</head>
+<body>
+    <header>
+        <img src="assets/rescue-logo.png" alt="Twin Cities Animal Rescue logo" width="180">
+        <h1>Contact and Get Involved</h1>
+        <p>Tell us how you would like to support animals in our community.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Adoption and Programs</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html" aria-current="page">Contact and Get Involved</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Our Service Area</h2>
+            <p>Twin Cities Animal Rescue serves people and animals in the Minneapolis–Saint Paul metropolitan area and nearby communities. Please use the form below to ask whether we can help in your area.</p>
+        </section>
+
+        <section>
+            <h2>Office Hours</h2>
+            <p>[Add the organization's confirmed office hours here before publishing.]</p>
+            <p>Visits and animal meet-and-greets should be arranged with the rescue team in advance.</p>
+        </section>
+
+        <section>
+            <h2>Interest Form</h2>
+            <p>Complete this form to tell us what you are interested in. A team member can follow up with more information.</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+
+                    <p>
+                        <label for="full-name">Name:</label><br>
+                        <input type="text" id="full-name" name="name" autocomplete="name" minlength="2" maxlength="60" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email address:</label><br>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Interest</legend>
+
+                    <p>
+                        <label for="interest">What would you like to learn about?</label><br>
+                        <select id="interest" name="interest" required>
+                            <option value="">Choose an option</option>
+                            <option value="volunteer">Volunteering</option>
+                            <option value="foster">Fostering an animal</option>
+                            <option value="adoption">Adoption information</option>
+                            <option value="donation">Donation or supplies</option>
+                            <option value="other">Other ways to help</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="availability">When are you usually available?</label><br>
+                        <select id="availability" name="availability" required>
+                            <option value="">Choose your availability</option>
+                            <option value="weekday-mornings">Weekday mornings</option>
+                            <option value="weekday-afternoons">Weekday afternoons</option>
+                            <option value="evenings">Evenings</option>
+                            <option value="weekends">Weekends</option>
+                            <option value="flexible">My schedule is flexible</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="experience">What is your experience with pets?</label><br>
+                        <select id="experience" name="pet-experience" required>
+                            <option value="">Choose an option</option>
+                            <option value="new">I am new to caring for pets</option>
+                            <option value="some">I have some experience</option>
+                            <option value="experienced">I have a lot of pet care experience</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <p>
+                        <label for="message">Tell us a little more about your interest or experience:</label><br>
+                        <textarea id="message" name="message" rows="5" cols="40" minlength="10" maxlength="500" required></textarea>
+                    </p>
+                </fieldset>
+
+                <p><button type="submit">Submit Interest Form</button></p>
+            </form>
+            <p>This is a class project form. It demonstrates form fields and browser validation, but it is not connected to a system that receives real inquiries.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Twin Cities Animal Rescue | Serving the Twin Cities community</p>
+        <p><a href="index.html">Return to the home page</a></p>
+    </footer>
+</body>
+</html>
