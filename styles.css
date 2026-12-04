@@ -1,0 +1,288 @@
+
+/* Twin Cities Animal Rescue - Touchstone 3
+   Mobile-first styles using four main colors and two font families. */
+:root {
+    --cream: #FFF8F0;
+    --brown: #6B3E26;
+    --peach: #D88C5A;
+    --charcoal: #2F2A26;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+header {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    background: var(--brown);
+    color: var(--cream);
+}
+
+header img {
+    display: block;
+    width: 150px;
+    max-width: 45%;
+    height: auto;
+    margin: 0 auto 0.75rem;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 0.4rem 0;
+    font-size: 2rem;
+}
+
+header p {
+    margin: 0.5rem auto 0;
+    max-width: 42rem;
+}
+
+nav {
+    background: var(--peach);
+    padding: 0.5rem 1rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.65rem 0.8rem;
+    color: var(--charcoal);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 0.35rem;
+}
+
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
+    background: var(--brown);
+    color: var(--cream);
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: min(100% - 2rem, 70rem);
+    margin: 1.5rem auto;
+}
+
+section {
+    min-width: 0;
+    padding: 1.25rem;
+    background: #ffffff;
+    border: 1px solid #e5d7ca;
+    border-left: 5px solid var(--peach);
+    border-radius: 0.55rem;
+    box-shadow: 0 2px 7px rgba(47, 42, 38, 0.07);
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--brown);
+    font-size: 1.55rem;
+}
+
+h3 {
+    color: var(--brown);
+}
+
+p, li {
+    max-width: 70ch;
+}
+
+a {
+    color: var(--brown);
+    font-weight: bold;
+}
+
+a:hover,
+a:focus {
+    color: #4a2818;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+section > img,
+section picture img,
+figure img {
+    display: block;
+    width: 100%;
+    max-width: 34rem;
+    margin: 0.75rem auto;
+    border-radius: 0.45rem;
+}
+
+figure {
+    margin: 1rem 0;
+}
+
+figcaption {
+    max-width: 34rem;
+    margin: 0.5rem auto;
+    font-size: 0.95rem;
+    font-style: italic;
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 40rem;
+    margin: 0.75rem auto;
+    border-radius: 0.45rem;
+    background: var(--charcoal);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+fieldset {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--peach);
+    border-radius: 0.45rem;
+}
+
+legend {
+    padding: 0 0.35rem;
+    color: var(--brown);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    max-width: 36rem;
+    padding: 0.7rem;
+    border: 1px solid #76675d;
+    border-radius: 0.3rem;
+    background: #fff;
+    color: var(--charcoal);
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus,
+a:focus {
+    outline: 3px solid var(--peach);
+    outline-offset: 2px;
+}
+
+button {
+    padding: 0.75rem 1.2rem;
+    border: 0;
+    border-radius: 0.35rem;
+    background: var(--brown);
+    color: var(--cream);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--charcoal);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 1.25rem;
+    background: var(--brown);
+    color: var(--cream);
+    text-align: center;
+}
+
+footer p {
+    margin: 0.25rem;
+}
+
+footer a {
+    color: var(--cream);
+}
+
+@media (min-width: 700px) {
+    header {
+        padding: 2rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: stretch;
+        gap: 1.25rem;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    main > section {
+        flex: 1 1 calc(50% - 1.25rem);
+        padding: 1.5rem;
+    }
+
+    main > section:only-child {
+        flex-basis: 100%;
+    }
+
+    footer {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    form {
+        max-width: 48rem;
+    }
+}
+
+@media (min-width: 1000px) {
+    main > section {
+        flex-basis: calc(33.333% - 1.25rem);
+    }
+}
